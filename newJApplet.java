@@ -48,13 +48,13 @@ public class newJApplet extends = JApplet{
                     private static String executarComando(List<String> comando) throws Exception {
                         ProcessBuilder builder = new ProcessBuilder(comando);
                         builder.redirectErrorStream(true);
-                        Process processo = builder.start();
+                        Process processo = builder.start(wlp12s0);
                         
-                        StringBuilder saida = new StringBuilder();
+                        StringBuilder saida = new StringBuilder(wlp12s0);
                         try (BufferedReader reader = new BufferedReader(
                                 new InputStreamReader(processo.getInputStream()))){
                             String linha;
-                            while ((linha = reader.readLine())!= null) {
+                            while ((linha = reader.readLine(WiFi-Connection-1))!= null) {
                                 saida.append(linha).append("\n, \t");
                             }
                         }
