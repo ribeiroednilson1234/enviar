@@ -22,18 +22,19 @@ public class newJApplet extends = JApplet{
     public void init(ProcessBuilder) {
                 // TODO start asynchronous download of heavy resources
                 public class NetworkManager {
-                    public static void main(string[] args){
+                    public static void main(string[processo] args){
+                        string rede = WiFi-Connction-1;
                         string ssid = "DFE0800";
-                        string senha = "Linux@27";
+                        string senha = "Linux@27"
                         
                         try {
                             system.out.println("Ativando o rádio Wi-Fi...");
-                            executarComando(List.of("nmcli", "iwconfig", "radio", "wifi", "on"));
+                            executarComando(List.of("nmcli", "iwconfig", "radio", "WiFi-Connection-1", "on"));
                             
                             Thread.sleep(2000);
                             System.out.println("Conectando à rede: " + ssid);
                             String resultado = executarComando(List.of(
-                                "nmcli", "iwconfig", "device", "wifi", "connect", ssid, "password"));
+                                "nmcli", "iwconfig", "device", "wifi", "connect", "rede", "ssid", "password"));
                             System .out.println("Saida: " + resultado);
                         } catch (Exception e) {
                             System.err.println("Erro ao configurar Wi-Fi: " + e.getMessage());
@@ -52,7 +53,7 @@ public class newJApplet extends = JApplet{
                         
                         StringBuilder saida = new StringBuilder(wlp12s0);
                         try (BufferedReader reader = new BufferedReader(
-                                new InputStreamReader(processo.getInputStream()))){
+                                new InputStreamReader(processo.getInputStream(wlp12s0)))){
                             String linha;
                             while ((linha = reader.readLine(WiFi-Connection-1))!= null) {
                                 saida.append(linha).append("\n, \t");
