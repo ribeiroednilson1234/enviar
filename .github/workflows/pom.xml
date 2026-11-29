@@ -1,4 +1,21 @@
- <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <packageSources>
+        <clear />
+        <add key="github" value="https://nuget.pkg.github.com/ribeiroednilson1234/index.json" />
+    </packageSources>
+    <packageSourceCredentials>
+        <github>
+            <add key="Username" value="ribeiroednilson1234" />
+            <add key="ClearTextPassword" value="GitHub2@2025" />
+        </github>
+    </packageSourceCredentials>
+</configuration>
+run
+on:
+dotnet nuget add source --username ribeiroednilson1234 --password GitHub2@2025--store-password-in-clear-text --name github "https://nuget.pkg.github.com/ribeiroednilson1234/index.json"
+
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
                       http://maven.apache.org/xsd/settings-1.0.0.xsd">
@@ -25,7 +42,7 @@
       </repositories>
     </profile>
   </profiles>
-
+  
   <servers>
     <server>
       <id>github</id>
