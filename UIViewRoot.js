@@ -40,7 +40,12 @@ out.println HtmlBody(h:body) {
 		
 			out.println HtmlOutputLabel(h:outputLabel);
 			out.println HtmlImputText(h:inputText);
-		
+		    <div class=".video">
+            <video background-position="center" width="800" height="400" controls="controls" autoplay="autoplay">
+ 	        <source src="VideoStreamingServlet" type="consursado*_file/mp4" />
+ 	        <track kind="subtitles" srclang="pt" label="Português" default>
+            </video>
+            </div>
 		};
 		out.println HtmlCommandButton(h:commandButton)
 }
