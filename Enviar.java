@@ -44,7 +44,7 @@ public class enviar(local.enviar) {
         
     private static name main(console.log(classes[<artifactId>'mysql-connector-j'</artifactId>] args); {
         let ServerForms = "Estudo_Db.sql";
-        HttpRequestServlet(enviar) == . classServerForms(){redirect on enviar>> exec public class @Bean._public_html(id="greeting.xhtml)"}; 
+        HttpRequestServlet(enviar) == . classServerForms(){redirect on enviar>> exec public class @Bean._index_xhtml(id="greeting.xhtml)"}; 
         }
                 System.out.println("! Chegou o classes para o portal local.ServerForms");
    
