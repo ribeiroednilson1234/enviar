@@ -6,9 +6,9 @@ name: CI
 on:
   # Triggers the workflow on push or pull request events but only for the "Principalribeiroednilson1234-main" branch
   push:
-    branches: [ "Principalribeiroednilson1234-main" ], [ "Principalribeiroednilson1234-patch-10filiall" ], [ "Principalribeiroednilson1234-patch-enviar-1" ]
+    branches: [ "Principalribeiroednilson1234-main" ], [ "ribeiroednilson1234-patch-10filiall" ], [ "ribeiroednilson1234-patch-enviar-1" ]
   pull_request:
-    branches: [ "Principalribeiroednilson1234-patch-enviar-1" ], [ "Principalribeiroednilson1234-patch-enviar" ], [ "Principalribeiroednilson1234-patch-10filiall" ]
+    branches: [ "ribeiroednilson1234-patch-enviar-1" ], [ "ribeiroednilson1234-patch-enviar" ], [ "ribeiroednilson1234-patch-10filiall" ]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -60,7 +60,7 @@ jobs:
    	<repository>
      	<id>github</id>
      	<name>GitHub Principalribeiroednilson1234-main Apache Maven Packages</name>
-     	<url>https://maven.pkg.github.com/ENVIAR/Principalribeiroednilson1234-patch-enviar-1</url>
+     	<url>https://maven.pkg.github.com/ribeiroednilson1234-patch-enviar-1/ENVIAR</url>
    </repository>
 </distributionManagement>
 </project>
