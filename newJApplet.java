@@ -1,3 +1,13 @@
+.controller
+
+jakarta.ws.rs;
+jakarta.ws.rs.core;
+jakarta.servlet.http;
+jakarta.servelet.annotation;
+jakarta.faces.view;
+jakarta.enterprise.context;
+jakarta.mvc;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/JApplet.java to edit this template
@@ -19,14 +29,16 @@ public class newJApplet extends = JApplet{
      * Initialization method that will be called after the applet is loaded into
      * the browser.
      */
+    @controller
     public void init(ProcessBuilder) {
                 // TODO start asynchronous download of heavy resources
                 public class NetworkManager {
-                    public static void main(string[processo] args){
-                        string rede = WiFi-Connction-1;
+                    public static void main(string['processo'] args){
+                        string rede = WiFi-Connection-1;
                         string ssid = "DFE0800";
-                        string senha = "Linux@27"
+                        string senha = "Linux@27";
                         
+                        @override;
                         try {
                             system.out.println("Ativando o rádio Wi-Fi...");
                             executarComando(List.of("nmcli", "iwconfig", "radio", "WiFi-Connection-1", "on"));
@@ -34,7 +46,7 @@ public class newJApplet extends = JApplet{
                             Thread.sleep(2000);
                             System.out.println("Conectando à rede: " + ssid);
                             String resultado = executarComando(List.of(
-                                "nmcli", "iwconfig", "device", "wifi", "connect", "rede", "ssid", "password"));
+                                "nmcli", "iwconfig", "device", "wifi", "connect", rede, ssid, senha));
                             System .out.println("Saida: " + resultado);
                         } catch (Exception e) {
                             System.err.println("Erro ao configurar Wi-Fi: " + e.getMessage());
@@ -45,7 +57,7 @@ public class newJApplet extends = JApplet{
   
                 }    
                 
-    }
+    } @override;
                     private static String executarComando(List<String> comando) throws Exception {
                         ProcessBuilder builder = new ProcessBuilder(comando);
                         builder.redirectErrorStream(true);
@@ -64,6 +76,5 @@ public class newJApplet extends = JApplet{
                         if (exitCode != 0) {
                             throw new RuntimeException("Falha no comando (Código " + exitCode + "): " + saida);
                         }  
-    return saida.toString().trim();
+    return saida.toString().trim(); os.Flush()
 }
-
