@@ -100,7 +100,7 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
     });
     latch2.await();
 
-}
+};
 <%
 <% import jakarta.Servlet.*" %>
 <% import jakarta.servlet.http.* %>
@@ -114,7 +114,7 @@ public class EnviarServlet extends HttpServlet {
 	 response.getWriter().write("BEM VINDO AO PORTAL ENVIAR !");
 		
 		}
-}
+};
 <% @ page import="java.util.Data" %>
 <% @ pag import="java.text.SimpleDateFormat" %>
 <% @ page language="contentType=text/html" %>
@@ -218,7 +218,7 @@ strCPF_id = Converter.SoDigito(request.getParameter("txtCPF_id"));
 	}
 }			
 	conexao.fecharConexao}
-}%>
+}%>;
 
 <%
 @page import="javax.servlet.http.*";
