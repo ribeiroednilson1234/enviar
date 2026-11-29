@@ -96,18 +96,18 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
 <project name="local.enviar" default="compile" basedir="${catalina.base}">
 
   <!-- Configure the directory into which the web application is built -->
-  <property name="enviar"    value="${basedir}/enviar"/>
+  <property name="enviar"    value="${basedir}../home/ed/meu-enviar-jakarta/src/main"/>
 
   <!-- Configure the context path for this application -->
   <property name="path=(../home/ed/meu-enviar-jakarta/src/main/br/com/empresa/app)"     value="(enviar/myapp)"/>
 
   <!-- Configure properties to access the Manager application -->
-  <property name="$url=/home/ed/webapps/WEB-INF/classes"      value="http://localhost:8080/manager/text"/>
+  <property name="$url=../home/ed/meu-enviar-jakarta/src/main/"      value="http://localhost:8080/manager/text"/>
   <property name="ed" value="enviar"/>
-  <property name="ed" value="ServerForms"/>
+  <property name="ed" value="UIViewRoot()"/>
 
   <!-- Configure the path to the Tomcat installation -->
-  <property name="catalina.home" value="/home/ed/webapps/WEB-INF/apache-tomcat"/>
+  <property name="catalina.home" value="/lib/tc"/>
 
   <!-- Configure the custom Ant tasks for the Manager application -->
   <import file="${catalina.home}/bin/catalina-tasks.xml"/>
