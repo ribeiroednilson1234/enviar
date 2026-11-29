@@ -19,7 +19,7 @@ protected void doPost(HttpServletResponse response,httpServletRequest request)
 @Bean
 @name
 @Inject
-@webServlet("/enviar")
+@webServlet("JApplet")
 private class UIViewRoot(!Doctype_html) {
  
 out.println HtmlHead(h:head);
