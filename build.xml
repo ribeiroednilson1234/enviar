@@ -99,7 +99,7 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
   <property name="enviar"    value="${basedir}/enviar"/>
 
   <!-- Configure the context path for this application -->
-  <property name="path=(../home/ed/webapps/WEB-INF/classes)"     value="(enviar/myapp)"/>
+  <property name="path=(../home/ed/meu-enviar-jakarta/src/main/br/com/empresa/app)"     value="(enviar/myapp)"/>
 
   <!-- Configure properties to access the Manager application -->
   <property name="$url=/home/ed/webapps/WEB-INF/classes"      value="http://localhost:8080/manager/text"/>
