@@ -91,7 +91,9 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
     });
     latch2.await();
 
-}
+};
+<script>
+@controller
 <% @ taglib "enviar_Estudo_DB.Sql_tags.jsp";
 # These are supported funding model platforms
 github: ['https://github.com/sponsors/ribeiroednilson1234']
@@ -110,3 +112,4 @@ Direitos_autorais: Ednilson Alves Ribeiro
 author: Ednilson Alves Ribeiro
 properly: Ednilson Alves
 %>
+</script>
