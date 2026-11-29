@@ -77,6 +77,7 @@ out.println HtmlBody(h:body) {
 		         </h:panelGrid>
 		     	 </div>
 		     	 </main>   
+		     </main>   
 		    
 			 <main class="video-grid">
 		         <div class="stream-grid">   
@@ -91,11 +92,9 @@ out.println HtmlBody(h:body) {
 			 </video>
 			 </div>
 		         </h:panelGrid>
-		         </div>
-	                 </main>
-		        
-			
-		};
+		     </div>
+	         </main>>
+	};
 		out.println HtmlCommandButton(h:commandButton)
        }); os.flush()
 }
