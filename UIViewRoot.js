@@ -1,4 +1,6 @@
-.controller
+package.servlet.*;
+
+import java.util.Properties;
 
 import org.apache.kafka.common.serialization.Serdes;
 import org.apache.kafka.common.utils.Bytes;
@@ -21,7 +23,7 @@ jakarta.mvc;
 package jakarta.faces.component.html;
 
 public class enviar extends HttpServlet(@WebServlet) { 
-
+@controller
 @Override
 protected void doPost(HttpServletResponse response,httpServletRequest request)
 	throws ServletException, IOException {
@@ -83,7 +85,7 @@ out.println HtmlBody(h:body) {
 		         <div class="stream-grid">   
 		         <h:panelGrid columns="1">
 			
-			 <h;inputLabel value="Video do dia:" />
+			 <h;inputLabel value="Video ao VIVO:" />
 			 <div class="vodeo-wrapper">
 			 <video width="100%" height="auto" controls="controls" autoplay="autoplay">
 			 	<source src="#{request.contextPath}/videoStream?id=#{meuBean.videoId}" type="video/mp4" />
@@ -93,7 +95,25 @@ out.println HtmlBody(h:body) {
 			 </div>
 		         </h:panelGrid>
 		     </div>
-	         </main>>
+	         </main>
+				 <main class="video-grid">
+		         <div class="stream-grid">   
+		         <h:panelGrid columns="9">
+		
+			 <h;inputLabel value="Video do dia:" />
+			 <div class="vodeo-wrapper">
+			 <video width="33%" height="auto" controls="controls" autoplay="autoplay">
+			 	<source src="#{request.contextPath}/videoStream?id=#{meuBean.videoId}" type="video/mp4" />
+			 	<span class="status-live">Camera: id=#{meuBean.videoId=$[ + '-' + ]}. Ao vivo</span>
+			 	Seu navegador precisa de suporte para a tag video
+			 </video>
+			 </div>
+		         </h:panelGrid>
+		     </div>
+	         </main>
+				
+
+
 	};
 		out.println HtmlCommandButton(h:commandButton)
        }); os.flush()
