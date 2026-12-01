@@ -1,3 +1,7 @@
+import jakarta.servlet.*;
+import jakarta.servlet.http.*;
+
+@controller
 try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
     // Start the client
     httpclient.start();
