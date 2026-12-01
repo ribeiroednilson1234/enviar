@@ -1,3 +1,14 @@
+.controller
+
+jakarta.ws.rs;
+jakarta.ws.rs.core;
+jakarta.servlet.http;
+jakarta.servelet.annotation;
+jakarta.faces.view;
+jakarta.enterprise.context;
+jakarta.mvc;
+
+@controller
 try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
     // Start the client
     httpclient.start();
