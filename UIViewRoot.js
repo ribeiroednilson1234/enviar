@@ -1,4 +1,5 @@
-package.servlet.*;
+import jakarta.servlet.*;
+import jakarta.servlet.http.*;
 
 import java.util.Properties;
 
