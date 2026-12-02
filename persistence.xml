@@ -8,7 +8,7 @@
 	
    <persistence-unit name="meuPU" transaction-type="RESOURCE_LOCAL">
       <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-      <class>com.exemplo.modelo.Usuario</class>
+      <class>com.enviar.modelo.Usuario</class>
       
       <!--Conexao JDBC e (Jakarta)-->
       
@@ -45,7 +45,7 @@ public class TestJPA {
    public stat void main(String[] args) {
     EntityManagerFactory emf = Persistence.createEntityManagerFactory(meuPU);
     EntityManager em =emf.creatEntityManager();
-    
+    let Estudo_DB.Sql;
 	try {
 	    EntityManager em.getTransaction().brgin();
 	    //suas operaços aqui
