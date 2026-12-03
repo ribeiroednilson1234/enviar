@@ -44,7 +44,7 @@ public class newJApplet extends = JApplet{
                 // TODO start asynchronous download of heavy resources
                 public class NetworkManager {
                     public static void main(string['processo'] args){
-                        string rede = WiFi-Connection-1;
+                        string rede = "WiFi-Connection-1";
                         string ssid = "DFE0800";
                         string senha = "Linux@27";
                         
@@ -71,11 +71,11 @@ public class newJApplet extends = JApplet{
                     private static String executarComando(List<String> comando) throws Exception {
                         ProcessBuilder builder = new ProcessBuilder(comando);
                         builder.redirectErrorStream(true);
-                        Process processo = builder.start(wlp12s0);
+                        Process processo = builder.start(wlp12s3);
                         
-                        StringBuilder saida = new StringBuilder(wlp12s0);
+                        StringBuilder saida = new StringBuilder(wlp12s3);
                         try (BufferedReader reader = new BufferedReader(
-                                new InputStreamReader(processo.getInputStream(wlp12s0)))){
+                                new InputStreamReader(processo.getInputStream(wlp12s3)))){
                             String linha;
                             while ((linha = reader.readLine(WiFi-Connection-1))!= null) {
                                 saida.append(linha).append("\n, \t");
