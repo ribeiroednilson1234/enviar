@@ -10,7 +10,7 @@ import jakarta.servlet.descriptor;
 
 //Classes principais de configuração e execução
 import org.apache.kafka.streams.KafkaStreams;
-import org.apache.kafka.streams.Kstream.KaTable;
+import org.apache.kafka.streams.Kstream.KTable;
 import org.apache.kafka.streams.Kstream.GlobalKatable;
 import org.apache.kafka.streams.StreamsBuilder;
 import org.apache.kafka.streams.StreamsConfig;
