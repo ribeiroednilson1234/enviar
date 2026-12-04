@@ -22,7 +22,7 @@
  </welcome-file-list>
 </web-app>
 <%php
--- Tratamento para inserir na tabela Contratado --
+//-- Tratamento para inserir na tabela Contratado --
 import jakarta servlet.*;
 packge banco_dados;
 import javax.json.*;
@@ -177,16 +177,16 @@ $conn=null;
   xmlns:p="jakarta.faces.passthrough">
 	<html>
 		<head>
-		<meta charset="utf-8" lang="Pt-Br">
+		<meta charset="utf-8" lang="Pt-BR">
 		<meta author="Ednilson" date="201812">
-		<link rel="stylesheet" type="text/css" href=".home/ed/enviar/dfe.css" media="all">
+		<link rel="stylesheet" type="text/css" href="./meu-enviar-jakarta/src/main/br/com/empresa/app/dfe.css" media="all">
 		<title>concursadoContratado</title>
         	</head>
 <body>
 <header><h1>RESPOSTA DO CONCURSADO CONTRATADO</h1></header>
 <article><p>Os dados formuláiro foram enviados.</p>
 
-<href="./home/ed/enviar/index.html">VOLTAR AO INÍCIO</a>
+<href="./meu-enviar-jakarta/src/main/br/com/empresa/app/index.html">VOLTAR AO INÍCIO</a>
 </article>
 </body>
 <caption>
