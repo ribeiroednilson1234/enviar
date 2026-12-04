@@ -80,9 +80,9 @@ $stmt->bindParam(':id', $id, PDO::PARAM_INT);
         <meta name="ENVIAR" content="página web conjunto de imagens">
         <meta author="Ednilson Alves" properly="Republica Federativa do Brasil" content="licença_properly">
         <meta name="viewport" content="width=device-width, initial-scale=2.0">
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="Content-Type" content="text/html" charset="UTF-8">
         <meta http-equiv="refresh" content="30">
-	<meta charset="utf-8" lang="Pt-Br">
+	<meta charset="utf-8" lang="Pt-BR">
 	<meta author="Ednilson" date="201812">
     	<meta charset="UTF-8">
     	<link rel="stylesheet" type="text/css" href="dfe.css" media="all">
