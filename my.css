@@ -131,10 +131,10 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
             	 
             	import java.servlet.faces;
             	import java.nio.file.Paths;
-                  Path /home/ed/enviar = Path.of("home", "ed", "NetBeansProjects", "ServerForms", "test", "dfe.css") 	
+                  Path /home/ed/enviar = Path.of("home", "ed", "meu-enviar-jakarta", "src", "main", "test", "dfe.css") 	
                   }
             
-            	System.out.println(request.getRequestUri([Paths.get=("home", "ed", "NetBeansProjects", "ServerForms", "test", "dfe.css")]) + "->" + response.getCode(<h:outputStylesheet library="css" name="/home/ed/NetBeansProjects/ServerForms/test/dfe.css.css" />));
+            	System.out.println(request.getRequestUri([Paths.get=("home", "ed", "meu-enviar-jakarta", "src", "java", "br", "com", "empresa", "app")]) + "->" + response.getCode(<h:outputStylesheet library="css" name="/home/ed/NetBeansProjects/ServerForms/test/dfe.css.css" />));
             	Runtime.getRuntime()>> .exec(Path.of) + <h:inputText value="#{bean.'dfe.css'}" />
             
     SimpleHttpResponse response = future.get();
