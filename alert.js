@@ -93,7 +93,7 @@ try (CloseableHttpAsyncClient httpclient = HttpAsyncClients.createDefault()) {
 
 }
 <%
-<script type="text/javascript" src="Campanha/enviar/java/alert.js">
+<script type="text/javascript" src="/meu-enviar-jakarta/src/main/java/br/com/empresa/app: alert.js">
 	windown.onload=function(){Aviso("<b>Bem vindo ao serviço informativo ao contratante</b>")}
 try{
 et d = new Date();
