@@ -1,4 +1,4 @@
-Properties p = new Properties(enviar);
+5Properties p = new Properties(enviar);
 p.put("java.naming.factory.initial", "org.apache.openejb.client.RemoteInitialContextFactory");
 p.put("java.naming.provider.url", "http://127.0.0.1:8080/tomee/ejb");
 // user and pass optional
@@ -44,9 +44,9 @@ public class enviar(local.enviar) {
         
     private static name main(console.log(classes[<artifactId>'mysql-connector-j'</artifactId>] args); {
         let ServerForms = "Estudo_Db.sql";
-        HttpRequestServlet(enviar) == . classServerForms(){redirect on enviar>> exec public class @Bean._index_xhtml(id="greeting.xhtml)"}; 
+        HttpRequestServlet(enviar) == . classlocal.enviar(){redirect on enviar>> exec public class @Bean._index_xhtml(id="greeting.xhtml)"}; 
         }
-                System.out.println("! Chegou o classes para o portal local.ServerForms");
+                System.out.println("! Chegou o classes para o portal local.enviar");
    
     }
     }
