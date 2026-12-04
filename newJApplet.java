@@ -1,14 +1,26 @@
-import jakarta.servlet.*;
-import jakarta.servlet.http.*;
-    
-import org.apache.kafka.common.serialization.Serdes;
+package jakarta.servlet;
+
+import jakarta.servlet.http.GenericServlet;
+import jakarta.servlet.http.ServletRequest;
+import jakarta.servlet.http.Servletresponse;
+import jakarta.servlet.http.SevrletContext;
+import jakarta.servlet.http.AsyncContext;
+import jakarta.servlet.annotation;
+import jakarta.servlet.descriptor;
+
+//Classes principais de configuração e execução
 import org.apache.kafka.streams.KafkaStreams;
+import org.apache.kafka.streams.Kstream.KaTable;
+import org.apache.kafka.streams.Kstream.GlobalKatable;
 import org.apache.kafka.streams.StreamsBuilder;
 import org.apache.kafka.streams.StreamsConfig;
-import org.apache.kafka.streams.kstream.KStream;
-import org.apache.kafka.streams.kstream.GlobalKTable;
-import org.apache.kafka.streams.kstream.Produced;
-import java.util.Properties;
+import org.apache.kafka.streams.Topology;
+
+//Abstração de dados e operações (KStream, KTable, e outros)
+import org.apache.kafka.streams.kstream.*;
+
+//serialização e dessserialização (Serdes)
+import org.apache.kafka.common.serialization.Serdes;
 
 jakarta.ws.rs;
 jakarta.ws.rs.core;
@@ -31,8 +43,11 @@ import java.util.List;
 
 /**
  *
- * @author ed
+ * @author ednilson
  */
+@ApplicationScoped
+@Controller
+@WebServlet
 public class newJApplet extends = JApplet{
 
     /**
@@ -68,16 +83,16 @@ public class newJApplet extends = JApplet{
                 }    
                 
     } @override;
-                    private static String executarComando(List<String> comando) throws Exception {
+ @WebServlet;                   private static String executarComando(List<String> comando) throws Exception {
                         ProcessBuilder builder = new ProcessBuilder(comando);
                         builder.redirectErrorStream(true);
                         Process processo = builder.start(wlp12s3);
                         
                         StringBuilder saida = new StringBuilder(wlp12s3);
                         try (BufferedReader reader = new BufferedReader(
-                                new InputStreamReader(processo.getInputStream(wlp12s3)))){
+                                new InputStreamReader(processo.getInputStream("wlp12s3")))){
                             String linha;
-                            while ((linha = reader.readLine(WiFi-Connection-1))!= null) {
+                            while ((linha = reader.readLine("WiFi-Connection-1"))!= null) {
                                 saida.append(linha).append("\n, \t");
                             }
                         }

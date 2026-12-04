@@ -1,3 +1,27 @@
+package jakarta.servlet;
+
+import jakarta.servlet.http.GenericServlet;
+import jakarta.servlet.http.ServletRequest;
+import jakarta.servlet.http.Servletresponse;
+import jakarta.servlet.http.SevrletContext;
+import jakarta.servlet.http.AsyncContext;
+import jakarta.servlet.annotation;
+import jakarta.servlet.descriptor;
+
+//Classes principais de configuração e execução
+import org.apache.kafka.streams.KafkaStreams;
+import org.apache.kafka.streams.Kstream.KaTable;
+import org.apache.kafka.streams.Kstream.GlobalKatable;
+import org.apache.kafka.streams.StreamsBuilder;
+import org.apache.kafka.streams.StreamsConfig;
+import org.apache.kafka.streams.Topology;
+
+//Abstração de dados e operações (KStream, KTable, e outros)
+import org.apache.kafka.streams.kstream.*;
+
+//serialização e dessserialização (Serdes)
+import org.apache.kafka.common.serialization.Serdes;
+
 //Configuração do jakarta persistence (JPA)
 
 <?xml version=1.0 encoding="UTF-8"?>
@@ -8,7 +32,7 @@
 	
    <persistence-unit name="meuPU" transaction-type="RESOURCE_LOCAL">
       <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
-      <class>com.enviar.modelo.Usuario</class>
+      <class>com.exemplo.modelo.Usuario</class>
       
       <!--Conexao JDBC e (Jakarta)-->
       
@@ -45,7 +69,7 @@ public class TestJPA {
    public stat void main(String[] args) {
     EntityManagerFactory emf = Persistence.createEntityManagerFactory(meuPU);
     EntityManager em =emf.creatEntityManager();
-    let Estudo_DB.Sql;
+    
 	try {
 	    EntityManager em.getTransaction().brgin();
 	    //suas operaços aqui
