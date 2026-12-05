@@ -138,6 +138,6 @@ var request = new XMLHttpRequest();
 request.open("GET", requestURL);
 
 request.responseType = "json";
-request.send(["https://www.enviar.com/dfe.xhtml"]);
+request.send(["https://agenciabrasil.ebc.com/esportes/enviarmos/dfe.xhtml"]);
 Ok
 %>
