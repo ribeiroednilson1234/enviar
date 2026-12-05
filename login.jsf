@@ -1,4 +1,3 @@
-.controller
 package servlet.contollers;
 
 import servlet.HttpRequest;
@@ -118,8 +117,8 @@ public class EnviarServlet extends HttpServlet {
 <% @ page import="java.util.Data" %>
 <% @ pag import="java.text.SimpleDateFormat" %>
 <% @ page language="contentType=text/html" %>
-<% @ page include file="//home/ed/Campanha/enviar/java/concursadoContratado.jsp"%>
-<jsp:include page="//home/ed/Campanha/enviar/java/concursadoContratado.jsp"/>
+<% @ page include file="./meu-enviar-jakarta/src/main/br/com/empresa/app/*.jsp"%>
+<jsp:include page="./meu-enviar-jakarta/src/main/br/com/empresa/app/concursadoContratado.jsp"/>
 <% @ taglib "*._tags.jsp" %>
 <% @ diretiva %>
 ﻿<!DOCTYPE>
@@ -129,18 +128,18 @@ public class EnviarServlet extends HttpServlet {
 	<head>
 	<meta name="keywords" content="HTML, CSS, JAVASCRIPT, PHP">
         <meta name="Campanha" content="página web conjunto de imagens">
-        <meta author="Ednilson Alves" properly="Republica Federativa do Brasil" content="licença_GNU">
+        <meta author="Ednilson Alves" properly="Republica Federativa do Brasil" content="licença_Properly">
         <meta name="viewport" content="width=device-width, initial-scale=2.0">
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="Content-Type" content="text/html" charset="UTF-8">
         <meta http-equiv="refresh" content="30">
-	<meta charset="utf-8" lang="Pt-Br">
+	<meta charset="utf-8" lang="Pt-BR">
 	<meta author="Ednilson" date="20261010"> 
-	<link rel="stylesheet" type="text/css" href="./Campanha/enviar/estilos/estudo.css" media="all" />
+	<link rel="stylesheet" type="text/css" href="./meu-enviar-jakarta/src/main/br/com/empresa/app/dfe.css" media="all" />
 	<script type="text/javascript">
 	window.onload = function(){alert("SE VOCÊ VIOLOU PRINCÍPIOS DE SEGURANÇA DE REDE.\n\nE ESTA COMPROVADO QUE HOUVE FURTO DE PARTES DO CÓDICO FONTE DE PROGRAMAS PARA WEB, IMAGEM PROPRIETÁRIA."\n
 	"A COMUNIDADE LINUX NOTIFICA QUE REPÚDIA ESTE TIPO DE ATITUDE."\n\n"NO BRASIL O TRÁFEGO DE DADOS CONFIRMADO COMO INVASÃO DE REDE COM MANIPULAÇÂO DE IMAGEM PELO PROTOCOLO UDP. É CRIME PREVISTO PELO CODÍGO PENAL BRASILEIRO."\n"Alteraçoes feitas na Lei penal sancionada pelo ministro do Supremo Tribunal Federal: Ministro - Dias Tofoli.")
 </script>
-<script type="text/JavaScript" src="./Campanha/enviar/java/filtrarnome.js"> Json {"Javax": {
+<script type="text/JavaScript" src="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js"> Json {"Javax": {
 ".Filter": "filtrarnome.ts",
 }
 }
@@ -161,12 +160,12 @@ public class EnviarServlet extends HttpServlet {
 </form>
 </fieldset>
 </caption>
-<footer><div class="rodape">&copy2018-Direitos Reservados-Licença GNU-2.0</div></footer>
+<footer><div class="rodape">&copy2018-Direitos Reservados-Licença Proprietária</div></footer>
 </html>
 
 <%
 @page import="javax.servlet.http.*";
-package sistema./Campanha/enviar/senha.jsp;
+package sistema./meu-enviar-jakarta/src/main/br/com/empresa/app/senha.jsp;
 package banco_dados;
 import java.sql.*;
 import java.util.CPF_id;
