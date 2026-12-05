@@ -1,4 +1,3 @@
-<%
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
  	xmlns:xsi=http://www.w3.org/2001/XMLSchema-instance"
@@ -93,27 +92,27 @@ else {
 <meta name="Campanha" content="página web conjunto de imagens">
 <meta author="Ednilson Alves" properly="Republica Federativa do Brasil" content="licença_properly">
 <meta name="viewport" content="width=device-width, initial-scale=2.0">
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Type" content="text/html" charset="UTF-8">
 <meta http-equiv="refresh" content="30">
-<meta charset="utf-8" lang="Pt-Br">
+<meta charset="utf-8" lang="Pt-BR">
 <meta author="Ednilson" date="201812"> 
-<link rel="stylesheet" type="text/css" href="./NetBeansProjects/enviar/dfe.css" media="all" />
+<link rel="stylesheet" type="text/css" href="./meu-enviar-jakarta/src/main/br/com/empresa/app/dfe.css" media="all" />
 <title>concursadoAprovado.phtml</title>
 </head><body>
 <caption>
 <div class="f1">
 <fieldset><legend>DADOS CADASTRAIS PARA CONTRATO DE CONCURSADO</legend>
 <form method="POST" name="form.html" action="<?php echo htmlspecialchars($_SERVER["$PHP_SELF"]); requere_once dirname"(./curto.php) . 'config.php'";?>" enctype="multipart/form-data">
-	<label for="./enviar/filtrarnome.js" name="Nome" id="CPF">Nome:</label><br>
+	<label for="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js" name="Nome" id="CPF">Nome:</label><br>
 		<input type="text" name="Nome" id="CPF" value="Contratado" size="60" maxlengeth="60" required><br>
-	<label for="./enviar/filtrarnome.js" name="Idade" id="Idade">Idade:</label><br>
+	<label for="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js" name="Idade" id="Idade">Idade:</label><br>
 		<input type="text" name="Idade" id="Idade" value="Contratado" size="60" maxlengeth="60" required><br>
-	<label for="./enviar/filtrarnome.js" nome="Identidade" id="Identidade">Identidade:</label><br>
+	<label for="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js" nome="Identidade" id="Identidade">Identidade:</label><br>
 		<input type="text" name="Identidade" id="Identidade" value="Contratado" size="60" maxlengeth="60" required><br>
-	<label for="./enviar/filtrarnome.js" nome="CPF" id="CPF">CPF:</label><br>
+	<label for="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js" nome="CPF" id="CPF">CPF:</label><br>
 		<input type="text" name="CPF" id="CPF" value="Contratado" size="60" maxlengeth="60" required><br><br>
        	
-	<input for="./enviar/filtrarnome.js" type="submit" value="Enviar">
+	<input for="./meu-enviar-jakarta/src/main/br/com/empresa/app/filtrarnome.js" type="submit" value="Enviar">
 	<input type="reset" id="Limpar" value="Limpar"<br><br>
 	</form>
 <hr><hr>
@@ -122,13 +121,13 @@ else {
         <form method="POST" id="Concursado*" action="<?php echo htmlspecialchars("$_SERVER['$PHP_SELF']" . <?php echo htmlspecialchars($_SERVER["$PHP_SELF"]); requere_once dirname"(./curto1.php) . 'config.php'";?>" enctype="multipart/form-data">
     <label for="Concursado.*_file" data-legend="Concursado.*_file">Imagem do Concursado</label>
     <select name="Concursado.*_file">
-    <option value="Concursado.*_file" data-legend="Concursado.*_file"><input type="file.*" name="Concursado.*_file" id="CPF" accept="./enviar/Concursado.*" requered></option>
+    <option value="Concursado.*_file" data-legend="Concursado.*_file"><input type="file.*" name="Concursado.*_file" id="CPF" accept="./meu-enviar-jakarta/src/main/br/com/empresa/app/Concursado.*" requered></option>
     <br><br>
     <input type="submit" value="Enviar Imagem do concursado"> 
     <h3>IMAGENS DO CONCURSADO APROVADO</h3>
     <div class="nova">
                 <figure>
-                <img src="./enviar/Concursado.*_file" alt="Concursado.*_file" name="Concursado.*_file" id="CPF">{ITEM}
+                <img src="./meu-enviar-jakarta/src/main/br/com/empresa/app/Concursado.*_file" alt="Concursado.*_file" name="Concursado.*_file" id="CPF">{ITEM}
                       <figcaption value="Concursado.*_file" maxlengeth="40" size="auto">CONCURSADO 001</figcaption>
                 </figure>
                 </div>
