@@ -16,7 +16,7 @@ on:
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
   # This workflow contains a single job called "build"
-  build: local.Enviar
+  build: enviar
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
 
@@ -55,7 +55,7 @@ jobs:
 	<version>4.4.0</version>
     </dependency>
     <name>enviar</name>
-	<artifactid>local.enviar</artifactid>
+	<artifactid>enviar</artifactid>
 	<distributionManagement>
    	<repository>
      	<id>github</id>
